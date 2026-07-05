@@ -91,7 +91,7 @@ function renderLayout({ title, description, bodyHtml, currentPath = "" }) {
     <nav class="nav">${navHtml}</nav>
     <main>${bodyHtml}</main>
     <footer class="footer">
-      © 2026 吴佳翮 · <a href="mailto:lpageo@163.com">lpageo@163.com</a> · <a href="https://github.com/blueberrycongee">github</a>
+      © 2026 吕思涵 · <a href="mailto:mu78797879@163.com">mu78797879@163.com</a> · <a href="https://github.com/muyy7879">github</a>
     </footer>
   </body>
 </html>
@@ -122,7 +122,7 @@ function renderPost({ title, dateDisplay, tags, html, prev, next, currentPath })
     : `<span class="post-nav-link post-next is-empty"></span>`;
 
   return renderLayout({
-    title: `${title} | 吴佳翮`,
+    title: `${title} | 吕思涵`,
     description: title,
     currentPath,
     bodyHtml: `
@@ -167,7 +167,7 @@ function renderWriting(posts, currentPath) {
   }
 
   return renderLayout({
-    title: "writing | 吴佳翮",
+    title: "writing | 吕思涵",
     description: "writing, notes, and reflections.",
     currentPath,
     bodyHtml: `
@@ -237,7 +237,7 @@ function renderIndex(posts, view, currentPath) {
   }
 
   return renderLayout({
-    title: `index · ${view} | 吴佳翮`,
+    title: `index · ${view} | 吕思涵`,
     description: "site-wide index",
     currentPath,
     bodyHtml: `
