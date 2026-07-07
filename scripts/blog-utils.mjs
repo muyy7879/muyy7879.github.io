@@ -55,18 +55,18 @@ export function parseFrontMatter(frontMatter) {
       return;
     }
 
-    const [rawKey, ...rest] = trimmed.split(":");
+    const [rawKey, ...rest] = trimmed.split(/[:：]/);
     if (!rawKey) {
       return;
     }
-    const key = rawKey.trim();
+    const key = rawKey.trim().toLowerCase();
     const value = rest.join(":").trim();
 
     if (key === "tags" || key === "categories") {
       currentKey = key;
       if (value) {
         data[key] = value
-          .split(/[,\s]+/)
+          .split(/[，,、\s]+/)
           .map((item) => normalizeListItem(item))
           .filter(Boolean);
       }
